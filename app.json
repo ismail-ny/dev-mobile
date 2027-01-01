@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "FitTrack",
+    "slug": "fittrack",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F8F8F5",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "ma.fittrack.app"
+    },
+    "android": {
+      "package": "ma.fittrack.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#356A48",
+        "foregroundImage": "./assets/foreground.png",
+        "monochromeImage": "./assets/monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-image",
+      "expo-secure-store",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#22392C",
+          "image": "./assets/splash.png",
+          "imageWidth": 160
+        }
+      ],
+      "expo-sqlite"
+    ],
+    "scheme": "fittrack"
+  }
+}
